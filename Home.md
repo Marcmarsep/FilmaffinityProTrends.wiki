@@ -18,4 +18,4 @@ _As a future work, it would be interesting to create a relational database, in w
 
 **The Script**
 
-_This work also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of the beautifulsoup library._
+_This work also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of **beautifulsoup** library._
