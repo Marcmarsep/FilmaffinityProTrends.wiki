@@ -35,6 +35,18 @@ _This work also includes the script through which the data has been obtained. Th
 
 _Basically we must control the **MAX_REGS** variable from which we control the maximum number of records that we want our data set to have. There are also some time.sleep declared to control the amount of url we request per second, in order to avoid being banned._
 
+Fields:
+
+Pelicula: The Name of the Movie.
+Date: The Year of Release.
+Duracio: The duration in min.
+Director: Name Of the director.
+Genre: The Genere.
+Autor: The Author of Review.
+Medi: Where the review has published.
+Tendencia: Trend of the review.
+Actors: The Cast Of the Movie.
+
 **Inspiration**
 
 _As a lover of the seventh art, I have always asked myself questions of the style:_
