@@ -42,6 +42,8 @@ _As a lover of the seventh art, I have always asked myself questions of the styl
 
 _To answer these questions it would be necessary to populate our set with data referring to the economic part. Also I think it is necessary to create a good design to be able to make massive consultations. However, I believe that this practice can be a good start._
 
+_I think that these types of questions could generate algorithms that respond to commercial purposes to maximize benefits. These algorithms could easily be exported to all types of products not necessarily related to the cinema._
+
 **Thanks.**
 
 _All the data in this dataset are public and are obtained from the Filmaffinity website. I want to thank the filaffinity website for its great work both as a directory of movies, as a repository of reviews, as well as creating a community where movie lovers can consult and interact._
