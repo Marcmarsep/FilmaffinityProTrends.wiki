@@ -23,11 +23,11 @@ _This Dataset in **csv** format separated by semicolons i contains a tendency of
 
 _The purpose of having extracted these data is to be able to perform a statistical analysis through which to create clusterings, in addition to analyzing whether the different variables are dependent. Trying to find out for example, if the cast, the actor or the director of the review are determining factors._
 
-
-
-_The purpose of having extracted these data is to be able to perform a statistical analysis through which to create clusterings, in addition to analyzing whether the different variables are dependent. Trying to find out for example, if the cast, the actor or the director of the review are determining factors._
-
 _As a future work, it would be interesting to create a relational database, in which also add factors such as the budget for creation, the income generated and even the criticism of web users. It could also be revealing to contrast with other similar websites._
+
+_It would also be nice to write an sript with which to update the data without having to download the existing ones._
+
+Note: To make the file lighter some criticisms have been ignored. However, if you want to get all the criticism you can run the script - take special care in how to set the time.sleep or you will be banned from Filmaffinity-. The validity of the data, given its nature is persistent, but requires daily updating.
 
 **The Script**
 
