@@ -25,12 +25,19 @@ _Basically we must control the **MAX_REGS** variable from which we control the m
 **Inspiration**
 
 _As a lover of the seventh art, I have always asked myself questions of the style:_
+
 -What factors are what make a movie like it or not?
+
 -That a director gets good reviews is synonymous with benefits?
+
 -Does the distribution influence the critical tendency?
+
 -To what extent does professional criticism coincide with that of the rest of mortals?
+
 -The logic makes me think that being a major critical mass is more profitable to focus
+
 -the movies to the non-professional sector. Is this true?
+
 -etc.
 
 _To answer these questions it would be necessary to populate our set with data referring to the economic part. Also I think it is necessary to create a good design to be able to make massive consultations. However, I believe that this practice can be a good start._
