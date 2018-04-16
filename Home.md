@@ -5,6 +5,7 @@
 Welcome to the FilmaffinityProTrends wiki!
 
 **The Dataset**
+
 _This Dataset in csv format separated by semicolons i contains a tendency of a review extracted from the Filmaffinity website in each record. The trends can be positive, neutral, or negative. In addition, it includes in each record: the title, the year of publication of the film, the distribution of actors, as well as the author of the review and the medium where it was published._
 
 _It also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of the beautifulsoup library._
