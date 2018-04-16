@@ -2,13 +2,11 @@
 # ![image](http://www.saidaonline.com/en/newsgfx/pop-corn-movies-saidaonline.jpg)
 ## Filmaffinity Professional Reviews Trends
 
-Welcome to the FilmaffinityProTrends wiki!
+Welcome to the _FilmaffinityProTrends_ wiki!
 
 **The Dataset**
 
-_This Dataset in csv format separated by semicolons i contains a tendency of a review extracted from the Filmaffinity website in each record. The trends can be positive, neutral, or negative. In addition, it includes in each record: the title, the year of publication of the film, the distribution of actors, as well as the author of the review and the medium where it was published._
-
-_It also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of the beautifulsoup library._
+_This Dataset in **csv **format separated by semicolons i contains a tendency of a review extracted from the Filmaffinity website in each record. The trends can be positive, neutral, or negative. In addition, it includes in each record: the title, the year of publication of the film, the distribution of actors, as well as the author of the review and the medium where it was published._
 
 _The purpose of having extracted these data is to be able to perform a statistical analysis through which to create clusterings, in addition to analyzing whether the different variables are dependent. Trying to find out for example, if the cast, the actor or the director of the review are determining factors._
 
@@ -18,4 +16,4 @@ _As a future work, it would be interesting to create a relational database, in w
 
 **The Script**
 
-_This work also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of **beautifulsoup** library._
+_This work also includes the script through which the data has been obtained. The script is programmed in **python** and makes extensive use of **beautifulsoup** library._
