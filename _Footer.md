@@ -1,2 +1,1 @@
-Marc Martínez Sepúlveda
-marcmarsep@gmail.com
+FilmaffinityProTrend 2018
