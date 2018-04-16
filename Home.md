@@ -19,3 +19,7 @@ _As a future work, it would be interesting to create a relational database, in w
 _This work also includes the script through which the data has been obtained. The script is programmed in **python** and makes extensive use of **beautifulsoup** library._
 
 _Basically we must control the **MAX_REGS** variable from which we control the maximum number of records that we want our data set to have. There are also some time.sleep declared to control the amount of url we request per second, in order to avoid being banned._
+
+**Thanks.**
+
+_All the data in this dataset are public and are obtained from the Filmaffinity website. I want to thank the filaffinity website for its great work both as a directory of movies, as a repository of reviews, as well as creating a community where movie lovers can consult and interact._
