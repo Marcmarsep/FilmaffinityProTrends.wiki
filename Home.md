@@ -47,3 +47,6 @@ _I think that these types of questions could generate algorithms that respond to
 **Thanks.**
 
 _All the data in this dataset are public and are obtained from the Filmaffinity website. I want to thank the filaffinity website for its great work both as a directory of movies, as a repository of reviews, as well as creating a community where movie lovers can consult and interact._
+
+_**License**_
+_I have decided to license this repository under **Released Under CC0: Public Domain License**, since, the data are not proprietary they are public, they do not contain author rights, since, the criticism is not included, only the tendency. I also think it is interesting that if someone wants to use the code or data set included in this repository, they can do it without any kind of restriction, or have to name the original work, since this does not have any remarkable peculiarity that can not have another similar . Also, in my opinion, to share is to live._
