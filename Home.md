@@ -12,10 +12,10 @@ _It also includes the script through which the data has been obtained. The scrip
 
 _The purpose of having extracted these data is to be able to perform a statistical analysis through which to create clusterings, in addition to analyzing whether the different variables are dependent. Trying to find out for example, if the cast, the actor or the director of the review are determining factors._
 
-_It also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of the beautifulsoup library._
-
 _The purpose of having extracted these data is to be able to perform a statistical analysis through which to create clusterings, in addition to analyzing whether the different variables are dependent. Trying to find out for example, if the cast, the actor or the director of the review are determining factors._
 
 _As a future work, it would be interesting to create a relational database, in which also add factors such as the budget for creation, the income generated and even the criticism of web users. It could also be revealing to contrast with other similar websites._
 
 **The Script**
+
+_This work also includes the script through which the data has been obtained. The script is programmed in python and makes extensive use of the beautifulsoup library._
