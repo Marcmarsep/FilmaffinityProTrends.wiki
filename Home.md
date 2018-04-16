@@ -10,8 +10,11 @@ _Any csv Reader_
 _Python 3. * with the following libraries:_
 
 `pip install csv`
+
 `pip install requests`
+
 `pip install lxml`
+
 `pip install beautifulsoup4`
 
 **The Dataset**
