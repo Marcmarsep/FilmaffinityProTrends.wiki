@@ -4,6 +4,16 @@
 
 Welcome to the _FilmaffinityProTrends_ wiki!
 
+**Prerequisites**
+
+_Any csv Reader_
+_Python 3. * with the following libraries:_
+
+`pip install csv`
+`pip install requests`
+`pip install lxml`
+`pip install beautifulsoup4`
+
 **The Dataset**
 
 _This Dataset in **csv** format separated by semicolons i contains a tendency of a review extracted from the Filmaffinity website in each record. The trends can be positive, neutral, or negative. In addition, it includes in each record: the title, the year of publication of the film, the distribution of actors, as well as the author of the review and the medium where it was published._
